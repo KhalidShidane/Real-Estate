@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Luxury Real Estate in Madrid - EstatePro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">EstatePro</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html" class="active">Properties</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="nav-right">
+            <input type="search" placeholder="Search..." class="search-input">
+        </div>
+    </nav>
+
+    <div class="main-layout">
+        <aside class="filter-panel">
+            <h3>Filters</h3>
+            <hr style="margin:15px 0; border:0; border-top:1px solid var(--border-color);">
+            
+            <div class="filter-section">
+                <h4>Price Range</h4>
+                <div style="display:flex; gap:10px;">
+                    <input type="number" placeholder="Min" style="width:50%; padding:5px;">
+                    <input type="number" placeholder="Max" style="width:50%; padding:5px;">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4>Bedrooms</h4>
+                <div class="btn-grid">
+                    <button class="btn-size">1+</button>
+                    <button class="btn-size active">2+</button>
+                    <button class="btn-size">3+</button>
+                </div>
+            </div>
+
+            <button class="btn btn-primary">Apply Filters</button>
+        </aside>
+
+        <main>
+            <h2 style="margin-bottom: 5px;">Luxury Real Estate in Madrid</h2>
+            <p style="color:var(--text-muted); margin-bottom:25px;">128 properties found</p>
+
+            <div class="properties-grid">
+                <div class="property-card">
+                    <span class="card-badge badge-available">Available</span>
+                    <button class="fav-btn"><i class="fa-solid fa-heart" style="color:red;"></i></button>
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=500" class="card-img" alt="Mansion">
+                    <div class="card-content">
+                        <div class="card-price">€1,250,000</div>
+                        <div class="card-title">Azure Heights Mansion</div>
+                        <div class="card-location">Salamanca, Madrid</div>
+                        <div class="card-features">
+                            <span><i class="fa-solid fa-bed"></i> 4</span>
+                            <span><i class="fa-solid fa-bath"></i> 3</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 320m²</span>
+                        </div>
+                        <a href="details.html" class="btn btn-outline" style="width:100%">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Zenith Penthouse - Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">EstatePro</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html" class="active">Properties</a>
+            <a href="favorites.html">Favorites</a>
+        </div>
+    </nav>
+
+    <div class="detail-container">
+        <div>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" class="gallery-main" alt="Main View">
+                <div class="gallery-thumbs">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=300" class="gallery-thumb" alt="Kitchen">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=300" class="gallery-thumb" alt="Bathroom">
+                </div>
+            </div>
+
+            <h1>The Zenith Penthouse</h1>
+            <p style="color:var(--text-muted); margin-bottom:20px;">442 Skyview Terrace, Beverly Hills, CA 90210</p>
+            
+            <h3>About this property</h3>
+            <p style="margin:15px 0; line-height:1.6; color:#334155;">
+                Experience unparalleled luxury at The Zenith Penthouse, a triumph of contemporary architecture situated at the highest point of Beverly Hills. Designed with precision and mathematical spacing...
+            </p>
+        </div>
+
+        <aside>
+            <div class="sidebar-box">
+                <h2>$12,450,000</h2>
+                <p style="color:var(--text-muted); margin-bottom:20px;">Est. Mortgage: $62,400/mo</p>
+                <button class="btn btn-primary" style="margin-bottom:10px;"><i class="fa-regular fa-calendar-check"></i> Book Now</button>
+                <button class="btn btn-success" style="width:100%"><i class="fa-regular fa-envelope"></i> Inquire</button>
+            </div>
+
+            <div class="sidebar-box">
+                <h4>Contact Agent</h4>
+                <div style="display:flex; align-items:center; gap:10px; margin:15px 0;">
+                    <i class="fa-solid fa-user-tie fa-2x"></i>
+                    <div><strong>Julian Vance</strong><br><small>Premier Portfolio Manager</small></div>
+                </div>
+                <form id="agent-form">
+                    <div class="form-group-box"><input type="text" placeholder="Full Name" required></div>
+                    <div class="form-group-box"><input type="email" placeholder="Email Address" required></div>
+                    <div class="form-group-box"><textarea rows="3" placeholder="I'm interested in viewing this property..."></textarea></div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

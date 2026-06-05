@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EstatePro - Discover Your Next Chapter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">EstatePro</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="nav-right">
+            <a href="#">Login</a>
+            <i class="fa-regular fa-user-circle fa-lg"></i>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Discover Your Next Chapter</h1>
+        <p>Access exclusive listings and institutional-grade data to find the home that defines your future.</p>
+        
+        <div class="search-filter-bar">
+            <div class="filter-group">
+                <label>Location</label>
+                <input type="text" placeholder="Where would you like to live?">
+            </div>
+            <div class="filter-group">
+                <label>Price Range</label>
+                <select>
+                    <option>$500k - $1M</option>
+                    <option>$1M - $5M</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Property Type</label>
+                <select>
+                    <option>Residential</option>
+                    <option>Commercial</option>
+                </select>
+            </div>
+            <button class="btn btn-primary" onclick="window.location.href='properties.html'"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+        </div>
+    </header>
+
+    <main style="padding: 60px 8%;">
+        <h2 style="margin-bottom: 20px;">Featured Properties</h2>
+        <div class="properties-grid">
+            <div class="property-card">
+                <span class="card-badge badge-available">Available</span>
+                <button class="fav-btn"><i class="fa-regular fa-heart"></i></button>
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500" class="card-img" alt="Luxury house">
+                <div class="card-content">
+                    <div class="card-price">$2,450,000</div>
+                    <div class="card-title">Skyline Vista Estate</div>
+                    <div class="card-location">Bel Air, Los Angeles, CA</div>
+                    <div class="card-features">
+                        <span><i class="fa-solid fa-bed"></i> 4</span>
+                        <span><i class="fa-solid fa-bath"></i> 3</span>
+                        <span><i class="fa-solid fa-ruler-combined"></i> 3,200 sqft</span>
+                    </div>
+                    <a href="details.html" class="btn btn-success" style="width:100%">Inquire</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="stats-bar">
+        <div><h2>12k+</h2><p>Properties Listed</p></div>
+        <div><h2>24/7</h2><p>Expert Support</p></div>
+        <div><h2>$4.2B</h2><p>Transaction Value</p></div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>EstatePro</h3>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

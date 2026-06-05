@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Saved Properties - EstatePro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">EstatePro</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="favorites.html" class="active">Favorites</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <main style="padding: 40px 8%;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:30px;">
+            <div>
+                <h1>Your Saved Properties</h1>
+                <p style="color:var(--text-muted);">Review and manage your favorite listings across the country.</p>
+            </div>
+            <button class="btn btn-outline"><i class="fa-solid fa-filter"></i> Filter</button>
+        </div>
+
+        <div class="properties-grid">
+            <div class="property-card">
+                <span class="card-badge badge-available">Available</span>
+                <button class="fav-btn"><i class="fa-solid fa-heart" style="color:red;"></i></button>
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500" class="card-img" alt="Malibu House">
+                <div class="card-content">
+                    <div class="card-price">$1,250,000</div>
+                    <div class="card-title">4522 Ocean View Dr</div>
+                    <div class="card-location">Malibu, CA</div>
+                    <div class="card-features">
+                        <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                    </div>
+                    <div style="display:flex; gap:10px;">
+                        <a href="details.html" class="btn btn-primary" style="width:50%;">View Details</a>
+                        <button class="btn btn-outline" style="width:50%;">Inquire</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
